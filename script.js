@@ -3,7 +3,7 @@ const joke = document.getElementById("joke");
 const jokeBtn = document.getElementById("jokeBtn");
 
 jokeBtn.addEventListener("click", generateJoke);
-generateJoke();
+// generateJoke();
 
 let urj = "https://v2.jokeapi.dev/joke/Any?blacklistFlags=nsfw,religious,political,racist,explicit";
 
